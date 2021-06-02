@@ -10,7 +10,7 @@ User needs to collect ghg emissions data for a specific scale (country, city, gr
 
 User needs to collect ghg emissions data for a specific data source with possibilities to filter on: geocomponent name, sector name, gas name and date.
 
-# Use case 2: Get emissions data by geocomponent
+# Use case 3: Get emissions data by geocomponent
 
 User needs to collect ghg emissions data for a specific geocomponent with possibilities to filter on: data source, sector name, gas name and date.
 
